@@ -1,0 +1,8 @@
+{
+    "name": "aditya76",
+    "description": "aditya76 repo",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/aditya76-git/cloudstream-extension/builds/plugins.json"
+    ]
+}
