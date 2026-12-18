@@ -1,0 +1,23 @@
+[
+    {
+        "iconUrl": "https://m.media-amazon.com/images/G/01/digital/video/DVUI/favicons/favicon-32x32.png",
+        "fileHash": "sha256-509b66e20498aede3c9e09d5cc68058e57266476162e27cffa930a64ce23b451",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/aditya76-git/cloudstream-extension",
+        "fileSize": 59834,
+        "status": 1,
+        "language": "hi",
+        "authors": [
+            "aditya76-git"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 1,
+        "internalName": "PrimeVideoMX",
+        "description": "MX Player (Amazon MX Player)",
+        "url": "https://raw.githubusercontent.com/aditya76-git/cloudstream-extension/builds/PrimeVideoMX.cs3",
+        "name": "PrimeVideoMX"
+    }
+]
