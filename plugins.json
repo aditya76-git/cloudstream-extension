@@ -19,5 +19,25 @@
         "description": "MX Player (Amazon MX Player)",
         "url": "https://raw.githubusercontent.com/aditya76-git/cloudstream-extension/builds/PrimeVideoMX.cs3",
         "name": "PrimeVideoMX"
+    },
+    {
+        "iconUrl": "https://www.sofascore.com/favicon.ico",
+        "fileHash": "sha256-0c311e51c97eeca0ed80235df6b567c0c8e8179bf8ddb03e049db33d7394e444",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/aditya76-git/cloudstream-extension",
+        "fileSize": 20281,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "aditya76-git"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "SofaScore",
+        "description": "Live football scores, fixtures & match pages (SofaScore)",
+        "url": "https://raw.githubusercontent.com/aditya76-git/cloudstream-extension/builds/SofaScore.cs3",
+        "name": "SofaScore"
     }
 ]
