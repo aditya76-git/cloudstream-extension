@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.sofascore.com/favicon.ico",
-        "fileHash": "sha256-0f05c1a64a52b99db0a1cf0e7f5f85993ac932fa99a4e4120a7f896efa41ad59",
+        "fileHash": "sha256-720f05014f429cff3f2a90c37e87a1be0067d9a586c84d5672fb0cc5bb77ab59",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/aditya76-git/cloudstream-extension",
-        "fileSize": 248128,
+        "fileSize": 256628,
         "status": 1,
         "language": "en",
         "authors": [
